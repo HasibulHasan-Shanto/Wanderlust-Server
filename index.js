@@ -46,7 +46,7 @@ const verifyApi =async (req, res, next) => {
     next()
 }
 app.get('/', (req, res) => {
-    res.send('Hello world')
+    res.send('Hello world how are you')
 })
 app.get('/add-destinations', async (req, res) => {
     const cursor = destinationsCollection.find({})
